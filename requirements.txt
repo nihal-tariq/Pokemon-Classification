@@ -1,0 +1,7 @@
+python-multipart
+uvicorn
+torch~=2.7.1
+timm~=1.0.19
+fastapi~=0.116.1
+torchvision~=0.22.1
+pillow~=11.3.0
