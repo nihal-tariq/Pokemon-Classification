@@ -12,12 +12,11 @@ import io
 from app.utils.class_names import get_class_names
 
 
-
 # Get the absolute path to the current script
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Dataset and model paths relative to current file
-DATASET_DIR = os.path.join(BASE_DIR ,"data", "train")
+DATASET_DIR = os.path.join(BASE_DIR, "data", "train")
 MODEL_PATH = os.path.join(BASE_DIR, "model", "efficientnet_b3_pokemon.pth")
 
 
@@ -42,6 +41,7 @@ transform = transforms.Compose([
 ])
 
 app = FastAPI()
+
 
 @app.post("/predict/")
 async def predict(file: UploadFile = File(...)):
