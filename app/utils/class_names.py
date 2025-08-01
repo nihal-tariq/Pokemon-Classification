@@ -12,5 +12,5 @@ def get_class_names(data_dir):
         list[str]: Sorted list of class names.
     """
     class_names = [folder for folder in os.listdir(data_dir) if os.path.isdir(os.path.join(data_dir, folder))]
-    class_names.sort()  # Optional: ensures consistent order
+    class_names.sort()
     return class_names
