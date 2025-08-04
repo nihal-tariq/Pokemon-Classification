@@ -1,6 +1,9 @@
 🧠 Pokémon Image Classifier
 This project is an advanced deep learning system built to classify images of Pokémon into 151 distinct classes. Leveraging EfficientNet, advanced augmentation strategies, and a robust FastAPI deployment pipeline, the model achieves 97% validation accuracy, with a 95% F1-score and test accuracy on a challenging, imbalanced test dataset.
 
+Available at: 
+http://209.182.234.233:8080/ 
+
 🚀 Features
 ✅ EfficientNet backbone for high performance with fewer parameters.
 
@@ -32,11 +35,11 @@ cd pokemon-classifier
 
 Step 2: Build the Docker Image
 
-docker build -t pokemon-classifier .
+docker build -t pokemon-fastapi-app .
 
 Step 3: Run the Docker Container 
 
-docker run -p 8080:8080 pokemon-classifier
+docker run -d -p 8080:8080 --name pokemon-app pokemon-fastapi-app
 
 The FastAPI app will be available at:
 📍 http://localhost:8080/docs (Swagger UI)
